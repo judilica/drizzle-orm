@@ -95,7 +95,7 @@
 		"hono": "^4.7.9",
 		"json-diff": "1.0.6",
 		"micromatch": "^4.0.8",
-		"minimatch": "^7.4.3",
+		"minimatch": "^11.0.8",
 		"mysql2": "3.14.1",
 		"node-fetch": "^3.3.2",
 		"ohm-js": "^17.1.0",
