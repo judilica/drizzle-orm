@@ -64,7 +64,7 @@
 		"drizzle-zod": "workspace:../drizzle-zod/dist",
 		"gel": "^2.0.0",
 		"get-port": "^7.0.0",
-		"mysql2": "^3.14.1",
+		"mysql2": "^3.25.0",
 		"pg": "^8.11.0",
 		"postgres": "^3.3.5",
 		"prisma": "5.14.0",
